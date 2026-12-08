@@ -1,11 +1,11 @@
 {
  "data": "2026-12-08",
- "generato": "2026-12-08T07:35:38+00:00",
+ "generato": "2026-12-08T18:14:18+00:00",
  "formato": "movimenti",
  "chiave": "settimana",
  "prova": false,
  "pagine": 3,
- "listino_cardtrader": "2026-12-07",
+ "listino_cardtrader": "2026-12-08",
  "voci": [
   {
    "id": "me01-188",
@@ -109,7 +109,7 @@
    "picco": false,
    "coerente": true,
    "confermata": false,
-   "it_ct": 89.98,
+   "it_ct": 89.97,
    "img": "https://assets.tcgdex.net/it/me/me02.5/295/high.png"
   },
   {
@@ -151,7 +151,7 @@
    "picco": false,
    "coerente": true,
    "confermata": true,
-   "it_ct": 89.44,
+   "it_ct": 89.59,
    "img": "https://assets.tcgdex.net/it/sv/sv08.5/162/high.png"
   },
   {
@@ -172,7 +172,7 @@
    "picco": false,
    "coerente": true,
    "confermata": true,
-   "it_ct": 4.0,
+   "it_ct": 4.01,
    "img": "https://assets.tcgdex.net/it/sv/sv10.5b/139/high.png"
   },
   {
