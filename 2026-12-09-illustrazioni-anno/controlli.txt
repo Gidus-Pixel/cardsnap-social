@@ -1,0 +1,22 @@
+ESCLUSA Moltres 130/128: trend 3.48 ma su CardTrader da 0.71: possibile carta sbagliata, esclusa
+ESCLUSA Lapras 131/128: trend 3.36 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
+ESCLUSA Zapdos 133/128: trend 3.6 ma su CardTrader da 0.59: possibile carta sbagliata, esclusa
+ESCLUSA Morpeko 135/128: trend 2.46 ma su CardTrader da 0.26: possibile carta sbagliata, esclusa
+ESCLUSA Mega Charizard Y-ex 022/217: trend 5.2 ma su CardTrader da 1.16: possibile carta sbagliata, esclusa
+ESCLUSA Mega Froslass-ex 047/217: trend 2.77 ma su CardTrader da 0.24: possibile carta sbagliata, esclusa
+ESCLUSA Pikachu-ex 057/217: trend 4.75 ma su CardTrader da 0.95: possibile carta sbagliata, esclusa
+ESCLUSA Clefairy-ex di Lylia 076/217: trend 2.28 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
+ESCLUSA Fezandipiti-ex 142/217: trend 4.41 ma su CardTrader da 0.19: possibile carta sbagliata, esclusa
+ESCLUSA Mega Dragonite-ex 152/217: trend 3.08 ma su CardTrader da 0.6: possibile carta sbagliata, esclusa
+ESCLUSA Beautifly 219/217: trend 5.04 ma su CardTrader da 1.09: possibile carta sbagliata, esclusa
+ESCLUSA Dustox 220/217: trend 2.93 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
+ESCLUSA Magcargo di Armonio 222/217: trend 6.03 ma su CardTrader da 1.17: possibile carta sbagliata, esclusa
+ESCLUSA Wattrel di Kissara 231/217: trend 4.56 ma su CardTrader da 0.94: possibile carta sbagliata, esclusa
+ESCLUSA Marill 232/217: trend 6.7 ma su CardTrader da 0.83: possibile carta sbagliata, esclusa
+ESCLUSA Hitmontop 240/217: trend 3.51 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
+ESCLUSA Medicham 241/217: trend 3.04 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
+ESCLUSA Carbink 242/217: trend 3.39 ma su CardTrader da 0.8: possibile carta sbagliata, esclusa
+ESCLUSA Staraptor di Ubaldo 249/217: trend 5.61 ma su CardTrader da 1.2: possibile carta sbagliata, esclusa
+ESCLUSA Mega Hawlucha-ex 268/217: trend 3.22 ma su CardTrader da 0.19: possibile carta sbagliata, esclusa
+ESCLUSA Rowlet 090/88: trend 4.04 ma su CardTrader da 0.33: possibile carta sbagliata, esclusa
+ESCLUSA Goldeen 087/84: trend 6.04 ma su CardTrader da 1.14: possibile carta sbagliata, esclusa
