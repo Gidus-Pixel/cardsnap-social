@@ -1,11 +1,11 @@
 {
  "data": "2026-12-10",
- "generato": "2026-12-10T07:31:33+00:00",
+ "generato": "2026-12-10T22:32:12+00:00",
  "formato": "top",
  "chiave": "me02",
  "prova": false,
  "pagine": 3,
- "listino_cardtrader": "2026-12-09",
+ "listino_cardtrader": "2026-12-10",
  "voci": [
   {
    "id": "me02-130",
@@ -109,7 +109,7 @@
    "picco": false,
    "coerente": true,
    "confermata": true,
-   "it_ct": 13.17,
+   "it_ct": 13.18,
    "img": "https://assets.tcgdex.net/it/me/me02/109/high.png"
   },
   {
