@@ -6,10 +6,11 @@ ESCLUSA Fezandipiti-ex 142/217: trend 4.24 ma su CardTrader da 0.19: possibile c
 ESCLUSA Mega Dragonite-ex 152/217: trend 3.39 ma su CardTrader da 0.6: possibile carta sbagliata, esclusa
 ESCLUSA Dustox 220/217: trend 2.91 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
 ESCLUSA Magcargo di Armonio 222/217: trend 5.79 ma su CardTrader da 1.17: possibile carta sbagliata, esclusa
-ESCLUSA Wattrel di Kissara 231/217: trend 4.5 ma su CardTrader da 0.87: possibile carta sbagliata, esclusa
+ESCLUSA Wattrel di Kissara 231/217: trend 4.5 ma su CardTrader da 0.86: possibile carta sbagliata, esclusa
 ESCLUSA Marill 232/217: trend 6.66 ma su CardTrader da 0.83: possibile carta sbagliata, esclusa
 ESCLUSA Mimikyu del Team Rocket 238/217: trend 16.7 ma su CardTrader da 4.1: possibile carta sbagliata, esclusa
 ESCLUSA Hitmontop 240/217: trend 3.41 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
 ESCLUSA Medicham 241/217: trend 4.12 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
 ESCLUSA Carbink 242/217: trend 3.99 ma su CardTrader da 0.8: possibile carta sbagliata, esclusa
+ESCLUSA Staraptor di Ubaldo 249/217: trend 4.99 ma su CardTrader da 1.1: possibile carta sbagliata, esclusa
 ESCLUSA Mega Hawlucha-ex 268/217: trend 4 ma su CardTrader da 0.19: possibile carta sbagliata, esclusa
