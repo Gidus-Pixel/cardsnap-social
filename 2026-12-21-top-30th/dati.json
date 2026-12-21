@@ -1,11 +1,11 @@
 {
  "data": "2026-12-21",
- "generato": "2026-12-21T07:07:32+00:00",
+ "generato": "2026-12-21T15:03:31+00:00",
  "formato": "top",
  "chiave": "30th",
  "prova": false,
  "pagine": 4,
- "listino_cardtrader": "2026-12-20",
+ "listino_cardtrader": "2026-12-21",
  "voci": [
   {
    "id": "30th-R",
@@ -46,7 +46,7 @@
    "picco": false,
    "coerente": true,
    "confermata": true,
-   "it_ct": 2548.64,
+   "it_ct": 2539.64,
    "img": "https://images.scrydex.com/pokemon/me55-B/small"
   },
   {
@@ -130,7 +130,7 @@
    "picco": false,
    "coerente": true,
    "confermata": true,
-   "it_ct": 30.3,
+   "it_ct": 33.52,
    "img": "https://assets.tcgdex.net/it/me/30th/150/high.png"
   },
   {
@@ -403,7 +403,7 @@
    "picco": false,
    "coerente": true,
    "confermata": false,
-   "it_ct": 0.48,
+   "it_ct": 0.47,
    "img": "https://assets.tcgdex.net/it/me/30th/145/high.png"
   },
   {
