@@ -1,0 +1,26 @@
+ESCLUSA Moltres 130/128: trend 3.58 ma su CardTrader da 0.72: possibile carta sbagliata, esclusa
+ESCLUSA Lapras 131/128: trend 3.26 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
+ESCLUSA Zapdos 133/128: trend 3.42 ma su CardTrader da 0.54: possibile carta sbagliata, esclusa
+ESCLUSA Morpeko 135/128: trend 2.43 ma su CardTrader da 0.25: possibile carta sbagliata, esclusa
+ESCLUSA Meowth di Alola 139/128: trend 2.76 ma su CardTrader da 0.38: possibile carta sbagliata, esclusa
+ESCLUSA Meowth di Galar 141/128: trend 2.83 ma su CardTrader da 0.15: possibile carta sbagliata, esclusa
+ESCLUSA Mega Charizard Y-ex 022/217: trend 5.5 ma su CardTrader da 1.16: possibile carta sbagliata, esclusa
+ESCLUSA Mega Froslass-ex 047/217: trend 3.01 ma su CardTrader da 0.34: possibile carta sbagliata, esclusa
+ESCLUSA Pikachu-ex 057/217: trend 4.73 ma su CardTrader da 0.99: possibile carta sbagliata, esclusa
+ESCLUSA Clefairy-ex di Lylia 076/217: trend 2.53 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
+ESCLUSA Fezandipiti-ex 142/217: trend 4.05 ma su CardTrader da 0.19: possibile carta sbagliata, esclusa
+ESCLUSA Dustox 220/217: trend 2.94 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
+ESCLUSA Magcargo di Armonio 222/217: trend 5.42 ma su CardTrader da 1.17: possibile carta sbagliata, esclusa
+ESCLUSA Snorunt 227/217: trend 5.31 ma su CardTrader da 1.32: possibile carta sbagliata, esclusa
+ESCLUSA Wattrel di Kissara 231/217: trend 5.47 ma su CardTrader da 0.8: possibile carta sbagliata, esclusa
+ESCLUSA Marill 232/217: trend 7.62 ma su CardTrader da 0.83: possibile carta sbagliata, esclusa
+ESCLUSA Togekiss 235/217: trend 4.7 ma su CardTrader da 1.04: possibile carta sbagliata, esclusa
+ESCLUSA Trevenant di Hop 237/217: trend 5.22 ma su CardTrader da 1.3: possibile carta sbagliata, esclusa
+ESCLUSA Hitmontop 240/217: trend 3.23 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
+ESCLUSA Medicham 241/217: trend 4.44 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
+ESCLUSA Carbink 242/217: trend 4.91 ma su CardTrader da 0.8: possibile carta sbagliata, esclusa
+ESCLUSA Mega Hawlucha-ex 268/217: trend 4.08 ma su CardTrader da 0.19: possibile carta sbagliata, esclusa
+ESCLUSA Tauros 096/86: trend 3.98 ma su CardTrader da 0.85: possibile carta sbagliata, esclusa
+ESCLUSA Mega Dragalge-ex 104/86: trend 2.85 ma su CardTrader da 0.69: possibile carta sbagliata, esclusa
+ESCLUSA Rowlet 090/88: trend 4.28 ma su CardTrader da 0.32: possibile carta sbagliata, esclusa
+ESCLUSA Goldeen 087/84: trend 5.95 ma su CardTrader da 0.98: possibile carta sbagliata, esclusa
