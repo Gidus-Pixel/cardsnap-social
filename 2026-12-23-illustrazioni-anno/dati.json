@@ -1,11 +1,11 @@
 {
  "data": "2026-12-23",
- "generato": "2026-12-23T06:59:17+00:00",
+ "generato": "2026-12-23T13:39:55+00:00",
  "formato": "illustrazioni",
  "chiave": "anno",
  "prova": false,
  "pagine": 3,
- "listino_cardtrader": "2026-12-22",
+ "listino_cardtrader": "2026-12-23",
  "voci": [
   {
    "id": "me02.5-226",
@@ -25,7 +25,7 @@
    "picco": false,
    "coerente": true,
    "confermata": false,
-   "it_ct": 17.54,
+   "it_ct": 17.51,
    "img": "https://assets.tcgdex.net/it/me/me02.5/226/high.png"
   },
   {
