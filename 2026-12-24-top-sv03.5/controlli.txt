@@ -1,0 +1,12 @@
+ESCLUSA Pidgeotto 017/165: trend 3.02 ma su CardTrader da 0.5: possibile carta sbagliata, esclusa
+ESCLUSA Alakazam-ex 065/165: trend 2.87 ma su CardTrader da 0.11: possibile carta sbagliata, esclusa
+ESCLUSA Jynx-ex 124/165: trend 2.4 ma su CardTrader da 0.2: possibile carta sbagliata, esclusa
+ESCLUSA Lapras 131/165: trend 2.74 ma su CardTrader da 0.18: possibile carta sbagliata, esclusa
+ESCLUSA Vaporeon 134/165: trend 2.94 ma su CardTrader da 0.31: possibile carta sbagliata, esclusa
+ESCLUSA Flareon 136/165: trend 2.81 ma su CardTrader da 0.39: possibile carta sbagliata, esclusa
+ESCLUSA Omanyte 138/165: trend 2.54 ma su CardTrader da 0.22: possibile carta sbagliata, esclusa
+ESCLUSA Aerodactyl 142/165: trend 2.8 ma su CardTrader da 0.4: possibile carta sbagliata, esclusa
+ESCLUSA Snorlax 143/165: trend 3.11 ma su CardTrader da 0.28: possibile carta sbagliata, esclusa
+ESCLUSA Zapdos-ex 145/165: trend 2.61 ma su CardTrader da 0.46: possibile carta sbagliata, esclusa
+ESCLUSA Dragonair 148/165: trend 4.25 ma su CardTrader da 0.6: possibile carta sbagliata, esclusa
+ESCLUSA Mewtwo 150/165: trend 3.87 ma su CardTrader da 0.65: possibile carta sbagliata, esclusa
